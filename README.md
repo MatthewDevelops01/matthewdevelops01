@@ -1,16 +1,13 @@
-## Hi there 👋
+# About Me
 
-<!--
-**MatthewDevelops01/matthewdevelops01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="experiences/about.svg" alt="About" width="100%" />
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="experiences.svg" alt="Experiences" width="100%" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="footer.svg" alt="Footer" width="100%" />
+</p>
